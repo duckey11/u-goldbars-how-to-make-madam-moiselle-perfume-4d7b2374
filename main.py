@@ -17,10 +17,6 @@ ENTRY = (
 def main():
     out_dir = "/output"
     os.makedirs(out_dir, mode=0o755, exist_ok=True)
-    try:
-        os.chmod(out_dir, 0o755)
-    except OSError:
-        pass
     path = os.path.join(out_dir, "entry.txt")
     with open(path, "w", encoding="utf-8", newline="\n") as f:
         f.write(ENTRY)
