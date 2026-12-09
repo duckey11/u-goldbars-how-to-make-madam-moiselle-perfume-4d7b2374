@@ -9,7 +9,7 @@ ENTRY = (
     "Madam Moiselle, inspired by: 30ml alcohol, 12 drops top orange, "
     "mandarin, bergamot, orange blossom; 10 heart Turkish rose, jasmine, "
     "ylang ylang, mimosa; 8 base patchouli, white musk, vanilla, vetiver, "
-    "tonka, opoponax. Macerate 4 wks, shake daily, filter. Patch-test; "
+    "tonka, opoponax. Macerate 4 wks, swirl daily, filter. Patch-test; "
     "no flame."
 )
 
